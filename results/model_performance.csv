@@ -1,0 +1,5 @@
+task,model,n,matches,accuracy,macro_f1
+tone,claude,200,165,0.8250,0.7461
+tone,openai,200,153,0.7650,0.6624
+stance,claude,200,142,0.7100,0.6902
+stance,openai,200,112,0.5600,0.5180

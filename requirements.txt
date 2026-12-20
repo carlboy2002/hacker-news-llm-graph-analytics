@@ -1,0 +1,2 @@
+# The command-line analysis and tests use only the Python standard library.
+# Optional: install Jupyter to edit the notebooks and see docs/methods.md for Spark.

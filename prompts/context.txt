@@ -1,0 +1,14 @@
+
+Story title: {story_title}
+
+Comment depth: {depth}
+
+Replying to:
+{target}
+
+<comment>
+{comment_text}
+</comment>
+
+Classify the comment according to the codebook.
+Return only the required JSON object.

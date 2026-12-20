@@ -1,0 +1,32 @@
+{
+  "stories": 402921,
+  "comments": 4221940,
+  "edges": 4218822,
+  "components": 406039,
+  "orphans": 3118,
+  "linked_by_depth": [
+    917397,
+    994407,
+    795193
+  ],
+  "stories_selected": 680,
+  "sampled": 19948,
+  "cleaned": 18627,
+  "excluded_pairs": 233,
+  "models": {
+    "claude": "claude-haiku-5-5",
+    "openai": "gpt-5.4-nano"
+  },
+  "accepted_before_recovery": {
+    "claude": 18590,
+    "openai": 18625
+  },
+  "locally_recovered": {
+    "claude": 1,
+    "openai": 0
+  },
+  "schema_recovered": {
+    "claude": 36,
+    "openai": 2
+  }
+}
